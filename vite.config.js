@@ -4,5 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base:"/Validation-Form-React/",
   plugins: [react(),  tailwindcss()],
 })
